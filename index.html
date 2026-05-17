@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="scene" aria-hidden="true">
+      <div class="moon"></div>
+      <div class="star star-1"></div>
+      <div class="star star-2"></div>
+      <div class="star star-3"></div>
+      <div class="star star-4"></div>
+      <div class="star star-5"></div>
+      <div class="shooting-star"></div>
+      <div class="dune dune-back"></div>
+      <div class="dune dune-mid"></div>
+      <div class="dune dune-front"></div>
+    </div>
+
+    <main class="login-card">
+      <header class="card-header" aria-hidden="true">
+        <div class="header-moon"></div>
+        <div class="header-star hs-1"></div>
+        <div class="header-star hs-2"></div>
+        <div class="header-star hs-3"></div>
+        <div class="header-dune hd-back"></div>
+        <div class="header-dune hd-mid"></div>
+        <div class="header-dune hd-front"></div>
+      </header>
+
+      <section class="card-form">
+        <h1>Login</h1>
+
+        <form action="#" method="post">
+          <label class="field">
+            <span class="field-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v1.2h19.2v-1.2c0-3.2-6.4-4.8-9.6-4.8z"
+                />
+              </svg>
+            </span>
+            <input type="text" name="username" placeholder="Username" autocomplete="username" />
+          </label>
+
+          <label class="field">
+            <span class="field-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17 9h-1V7a4 4 0 0 0-8 0v2H7a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2zm-3 0H10V7a2 2 0 1 1 4 0v2z"
+                />
+              </svg>
+            </span>
+            <input
+              type="password"
+              name="password"
+              placeholder="Password"
+              autocomplete="current-password"
+            />
+          </label>
+
+          <div class="form-options">
+            <label class="remember">
+              <input type="checkbox" name="remember" class="toggle-input" />
+              <span class="toggle" aria-hidden="true"></span>
+              <span>remember me</span>
+            </label>
+            <a href="#" class="forgot">forgot password</a>
+          </div>
+
+          <button type="submit">Login</button>
+        </form>
+
+        <a href="#" class="create-account">Create Account</a>
+      </section>
+    </main>
+  </body>
+</html>
